@@ -226,12 +226,12 @@
         "operation": "list",
         "base": {
           "__rl": true,
-          "value": "appPJKYVqXtBFxYFb",
+          "value": "<AIRTABLE_BASE_ID>",
           "mode": "id"
         },
         "table": {
           "__rl": true,
-          "value": "tbl6Q603dyQceKNXK",
+          "value": "<AIRTABLE_MATTERS_TABLE_ID>",
           "mode": "id"
         },
         "additionalOptions": {
@@ -278,17 +278,17 @@
         "operation": "create",
         "base": {
           "__rl": true,
-          "value": "appPJKYVqXtBFxYFb",
+          "value": "<AIRTABLE_BASE_ID>",
           "mode": "list",
           "cachedResultName": "Oscar_Legal_Practitioners",
-          "cachedResultUrl": "https://airtable.com/appPJKYVqXtBFxYFb"
+          "cachedResultUrl": "https://airtable.com/<AIRTABLE_BASE_ID>"
         },
         "table": {
           "__rl": true,
-          "value": "tbl6Q603dyQceKNXK",
+          "value": "<AIRTABLE_MATTERS_TABLE_ID>",
           "mode": "list",
           "cachedResultName": "Matters",
-          "cachedResultUrl": "https://airtable.com/appPJKYVqXtBFxYFb/tbl6Q603dyQceKNXK"
+          "cachedResultUrl": "https://airtable.com/<AIRTABLE_BASE_ID>/<AIRTABLE_MATTERS_TABLE_ID>"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -350,12 +350,12 @@
         "operation": "update",
         "base": {
           "__rl": true,
-          "value": "appPJKYVqXtBFxYFb",
+          "value": "<AIRTABLE_BASE_ID>",
           "mode": "id"
         },
         "table": {
           "__rl": true,
-          "value": "tbl6Q603dyQceKNXK",
+          "value": "<AIRTABLE_MATTERS_TABLE_ID>",
           "mode": "id"
         },
         "recordId": "={{ $('Create Airtable Record').first().json.id }}",
@@ -388,12 +388,12 @@
         "operation": "update",
         "base": {
           "__rl": true,
-          "value": "appPJKYVqXtBFxYFb",
+          "value": "<AIRTABLE_BASE_ID>",
           "mode": "id"
         },
         "table": {
           "__rl": true,
-          "value": "tbl6Q603dyQceKNXK",
+          "value": "<AIRTABLE_MATTERS_TABLE_ID>",
           "mode": "id"
         },
         "recordId": "={{ $json.is_new_matter ? $('Create Airtable Record').first().json.id : $json.matter_id }}",
@@ -595,10 +595,10 @@
         "triggerOn": "specificFolder",
         "folderToWatch": {
           "__rl": true,
-          "value": "1GC6oAtgv3nXwYfplISz6qZrEvK2LhuGF",
+          "value": "<MATTERS_DRIVE_FOLDER_ID>",
           "mode": "list",
           "cachedResultName": "Matters",
-          "cachedResultUrl": "https://drive.google.com/drive/folders/1GC6oAtgv3nXwYfplISz6qZrEvK2LhuGF"
+          "cachedResultUrl": "https://drive.google.com/drive/folders/<MATTERS_DRIVE_FOLDER_ID>"
         },
         "event": "fileCreated",
         "options": {}

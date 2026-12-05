@@ -15,12 +15,11 @@ Import workflows in this exact order to preserve webhook dependencies:
 1. Go to **n8n → Workflows → Import from File**
 2. Import in this sequence:
    1. `WF-07_Approval_Delivery.json` ← import first (other workflows call this)
-   2. `WF-04_Research_Agent.json`
-   3. `WF-05_Drafting_Agent.json`
-   4. `WF-06_CRM_Agent.json`
-   5. `WF-03_Orchestrator.json`
-   6. `WF-02_Matter_Memory.json`
-   7. `WF-01_Unified_Intake.json` ← activate last
+   2. `WF-03_Master_Agent.json`
+   3. `WF-02_Matter_Memory.json`
+   4. `WF-01_Unified_Intake.json` ← activate last
+
+> **Note:** The original design had separate Research (WF-04), Drafting (WF-05) and CRM (WF-06) workflows. In the current build, research and drafting are handled by the single Master Legal Agent in WF-03, which uses Pinecone memory, LawPavilion and Tavily web search as tools. WF-04 to WF-06 are not included; references to them elsewhere in these docs describe the planned split.
 
 ---
 
@@ -107,10 +106,9 @@ Oscar Legal Practitioners/
 
 Activate in this order:
 1. WF-07 (Approval & Delivery)
-2. WF-04, WF-05, WF-06 (Specialist Agents)
-3. WF-03 (Orchestrator)
-4. WF-02 (Matter Memory)
-5. **WF-01 (Unified Intake) — activate last** ← this opens the system to input
+2. WF-03 (Master Legal Agent)
+3. WF-02 (Matter Memory)
+4. **WF-01 (Unified Intake) — activate last** ← this opens the system to input
 
 ---
 

@@ -6,6 +6,8 @@
 
 ## n8n Credentials to Create
 
+> In the current build, research and drafting (planned as WF-04 and WF-05) run inside WF-03, the Master Legal Agent, so their credentials attach to WF-03. The CRM agent (WF-06) is not yet built. Google Gemini is currently used by WF-01 (vision OCR) and WF-07 (reading the lawyer's reply).
+
 Go to: `n8n Settings → Credentials → Add Credential`
 
 | Credential Name | Type in n8n | Service | Where Used |
